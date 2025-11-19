@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  sans-serif;
+}
+body{
+    background-color: black;
+}
+.container{
+    background-color: black;
+    color: white;
+    margin: 30px;
+
+}
+.table{
+    border: 2px solid white ;
+    border-radius: 1%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+h2{
+    color: white;
+    padding-top: 2rem;
+    padding-left: 2rem;
+}
+.right-side{
+    border: solid 1.8px;
+    padding: 0.8rem;
+    border-radius: 2%;
+}
+.url{
+ border: 1.8px solid white ;
+ padding: 0.5rem;
+ border-radius: 2%;
+}
+#btn{
+  padding: 7px;
+  font-size: 14px;
+ font-weight: 500px;
+}
+.result{
+    border-left: 1.04rem solid blue ;
+    padding: 2rem;
+    width: 40rem;
+    background-color: rgb(37, 36, 36);
+    border-radius: 4%;
+}
+#para{
+
+}
+
+
+const url = 'https://imdb236.p.rapidapi.com/imdb/tt0816692';
+const options = {
+	method: 'GET',
+	headers: {
+		'x-rapidapi-key': 'e46ba78d43msh5e22e0644fb0ae5p1e47a4jsnf891518c8c9d',
+		'x-rapidapi-host': 'imdb236.p.rapidapi.com'
+	}
+};
+
+try {
+	const response = await fetch(url, options);
+	const result = await response.text();
+	console.log(result);
+} catch (error) {
+	console.error(error);
+}

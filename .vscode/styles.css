@@ -1,0 +1,40 @@
+*{
+   margin: 0; 
+    padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    background-color:  rgb(236, 239, 158);
+}
+#joke{
+    padding: 20px;
+}
+  #joke-box {
+    background: #bef5f2e4;
+    padding: 20px;
+    margin: auto;
+    border-radius: 20px;
+    max-width: 500px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+  #joke-box:hover{
+    transform: scale(1.04);
+  }
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: rgb(255, 0, 0);
+  }

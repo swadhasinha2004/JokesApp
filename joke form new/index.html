@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- <label>Select category:</label>
+       
+    <input type="radio" id="Any" name="categories" value="Any" onchange="getCategory(event)" checked> 
+      <label>Any</label><br>
+  
+      <label>
+        <input type="radio" id="custom" name="categories" value="custom" onchange="getCategory(event)"> Custom
+      </label><br>
+
+      <select name="" id="select" disabled onchange="getCustomCategory(event)">
+        <option value="Programming">Programming</option>
+        <option value="Misc">Misc</option>
+        <option value="Dark">Dark</option>
+        <option value="Pun">Pun</option>
+        <option value="Spooky">Spooky</option>
+        <option value="Christmas">Christmas</option>
+      </select> -->
+
+      <!-- <button id="getAnyJoke">Get Joke</button>
+    <div id="joke-container"></div>
+    <div id="joke-count"></div> -->
+
+    
+
+
+    
+  <h2>Try it out here:</h2>
+  <hr color="blue">
+  <div class="container">
+    <table class="table" cellspacing="20px">
+      <tr>
+        <td class="left-side">
+          <label for="">Select category / categories:</label>
+        </td>
+          <td class="right-side">
+            <input type="radio" name="r1" id="Any" value="Any"> <br>
+            <label for="Any">Any</label>
+           <input type="radio" name="r1" id="Any-custom" value="Custom">Custom :
+          <label for="Any-custom"></label> 
+          <input type="checkbox" name="" id="">Programming
+          <label for=""></label>
+          <input type="checkbox" name="" id="">Misc
+          <label for=""></label>
+          <input type="checkbox" name="" id="">Dark
+          <label for=""></label>
+          <input type="checkbox" name="" id="">Pun
+          <label for=""></label>
+          <input type="checkbox" name="" id="">Spooky
+          <label for=""></label>
+          <input type="checkbox" name="" id="">Christmas
+          <label for=""></label>
+          </td>
+      </tr>
+<tr>
+  <td class="left-side">Select language:</td>
+  <td class="right-side"><select name="" id="">
+    <option value="">en - English</option>
+    <option value="">cs - Czech</option>
+    <option value="">de - German</option>
+    <option value="">es - Spanish</option>
+    <option value="">fr - French</option>
+    <option value="">pt - Portuguese</option>
+  </select></td>
+</tr>
+       <tr>
+        <td class="left-side">Select flags to blacklist:</td>
+        <td class="right-side">(optional)<input type="checkbox" name="" id="">nsfw
+        <input type="checkbox" name="" id="">religious
+        <input type="checkbox" name="" id="">political
+        <input type="checkbox" name="" id="">racist
+        <input type="checkbox" name="" id="">sexist
+        <input type="checkbox" name="" id="">explicit
+        </td>
+</tr>
+<tr>
+  <td class="left-side">Select response format:</td>
+<td class="right-side"><input type="radio">default (json)
+<input type="radio" name="" id="">xml
+<input type="radio" name="" id="">yaml
+<input type="radio" name="" id="">plain text
+</td>
+</tr>
+    <tr>
+      <td class="left-side">Select at least one joke type:</td>
+      <td class="right-side"><input type="checkbox" name="" id="">single
+      <input type="checkbox" name="" id="">twopart</td>
+    </tr>
+    <tr>
+      <td class="left-side">Search for a joke that
+        contains this search string:</td>
+      <td class="right-side"><input type="text" placeholder="(optional)">
+      </td>
+    </tr>
+    <tr>
+      <td class="left-side">Search for a joke
+        in this ID range:</td>
+        <td class="right-side">From:<input type="number" name="" id="" min="0" max="1367">
+          To:<input type="number" name="" id="" min="0" max="1367">
+        </td>
+    </tr>
+    <tr>
+      <td class="left-side">Amount of jokes:</td>
+      <td class="right-side"><input type="number" name="" id="" min="1" max="1367"></td>
+    </tr>
+    <tr>
+      <td class="url">URL: <input type="url" name="" id=""><br><br>
+     <button id="btn">Reset Form</button>
+     <button id="btn">Send Request ></button>
+    </td>
+    </tr>
+
+  <div class="result-box">
+  <tr>
+  <td class="result">Result: <hr color="blue">
+    <br><br>
+ <p id="para">(Set parameters and click "send Request" above)</p>
+</td></tr></div>
+</table>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
